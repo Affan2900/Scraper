@@ -1,0 +1,2932 @@
+[
+    {
+        "Category": "Fresh fruit",
+        "Items": [
+            {
+                "Name": "Bananas",
+                "Price": "$016",
+                "Size/Weight": "$0.49 / lb"
+            },
+            {
+                "Name": "Strawberries, Package",
+                "Price": "$259",
+                "Size/Weight": "1 lb"
+            },
+            {
+                "Name": "Blueberries, Package",
+                "Price": "$269",
+                "Size/Weight": "1 pt"
+            },
+            {
+                "Name": "Cantaloupe",
+                "Price": "$229",
+                "Size/Weight": "1 each"
+            },
+            {
+                "Name": "Mandarins, Bag",
+                "Price": "$395",
+                "Size/Weight": "3 lb"
+            },
+            {
+                "Name": "Large Avocado",
+                "Price": "$089",
+                "Size/Weight": "1 each"
+            },
+            {
+                "Name": "Mini Avocados, Bag",
+                "Price": "$329",
+                "Size/Weight": "6 ct"
+            },
+            {
+                "Name": "Blackberries, Package",
+                "Price": "$245",
+                "Size/Weight": "6 oz"
+            },
+            {
+                "Name": "Limes, Bag",
+                "Price": "$275",
+                "Size/Weight": "1 lb"
+            },
+            {
+                "Name": "Peaches, Bag",
+                "Price": "$355",
+                "Size/Weight": "2 lb"
+            },
+            {
+                "Name": "Organic Strawberries, Package",
+                "Price": "$355",
+                "Size/Weight": "1 lb container"
+            },
+            {
+                "Name": "Honeycrisp Apples, Bag",
+                "Price": "$475",
+                "Size/Weight": "2 lb"
+            },
+            {
+                "Name": "Red Cherries, Bag",
+                "Price": "$538",
+                "Size/Weight": "$2.69 / lb"
+            },
+            {
+                "Name": "Raspberries, Package",
+                "Price": "$299",
+                "Size/Weight": "6 oz"
+            },
+            {
+                "Name": "Jumbo Blueberries, Package",
+                "Price": "$549",
+                "Size/Weight": "9.8 oz"
+            },
+            {
+                "Name": "Nectarines, Bag",
+                "Price": "$375",
+                "Size/Weight": "2 lb"
+            },
+            {
+                "Name": "Pink Lady Apples, Bag",
+                "Price": "$385",
+                "Size/Weight": "3 lb"
+            },
+            {
+                "Name": "Plums, Bag",
+                "Price": "$385",
+                "Size/Weight": "2 lb"
+            },
+            {
+                "Name": "Organic Blueberries, Package",
+                "Price": "$409",
+                "Size/Weight": "1 pint container"
+            },
+            {
+                "Name": "Kiwi, Package",
+                "Price": "$475",
+                "Size/Weight": "2 lb container"
+            },
+            {
+                "Name": "Pineapple",
+                "Price": "$229",
+                "Size/Weight": "1 each"
+            },
+            {
+                "Name": "Seedless Lemons, Bag",
+                "Price": "$319",
+                "Size/Weight": "1 lb"
+            },
+            {
+                "Name": "Golden Kiwi, Package",
+                "Price": "$439",
+                "Size/Weight": "1 lb container"
+            },
+            {
+                "Name": "Specially Selected Cara Cara Oranges, Bag",
+                "Price": "$475",
+                "Size/Weight": "3 lb"
+            },
+            {
+                "Name": "Little Salad Bar Pineapple Spears, Package",
+                "Price": "$429",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Little Salad Bar Mango Slices, Package",
+                "Price": "$549",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Organic Bananas",
+                "Price": "$073",
+                "Size/Weight": "$0.73 / lb"
+            },
+            {
+                "Name": "Lemons, Bag",
+                "Price": "$345",
+                "Size/Weight": "2 lb"
+            },
+            {
+                "Name": "Granny Smith Apples, Bag",
+                "Price": "$395",
+                "Size/Weight": "3 lb"
+            },
+            {
+                "Name": "Cosmic Crisp Apples, Bag",
+                "Price": "$319",
+                "Size/Weight": "2 lb"
+            },
+            {
+                "Name": "Organic Avocados, Bag",
+                "Price": "$405",
+                "Size/Weight": "4 ct"
+            },
+            {
+                "Name": "Organic Green Grapes, Package",
+                "Price": "$549",
+                "Size/Weight": "2 lb bunch"
+            },
+            {
+                "Name": "Gala Apples, Bag",
+                "Price": "$329",
+                "Size/Weight": "3 lb"
+            },
+            {
+                "Name": "Cotton Candy Grapes, Package",
+                "Price": "$799",
+                "Size/Weight": "2 lb"
+            },
+            {
+                "Name": "Autumn Crisp Grapes, Package",
+                "Price": "$659",
+                "Size/Weight": "2 lb"
+            },
+            {
+                "Name": "Anjou Pears, Bag",
+                "Price": "$529",
+                "Size/Weight": "1 each"
+            },
+            {
+                "Name": "Orange",
+                "Price": "$175",
+                "Size/Weight": "16.9 fl oz"
+            },
+            {
+                "Name": "Cherry",
+                "Price": "$175",
+                "Size/Weight": "16.9 fl oz"
+            }
+        ]
+    },
+    {
+        "Category": "Fresh vegetables",
+        "Items": [
+            {
+                "Name": "Mini Cucumbers, Package",
+                "Price": "$215",
+                "Size/Weight": "1 lb"
+            },
+            {
+                "Name": "Multi-Colored Peppers, Package",
+                "Price": "$285",
+                "Size/Weight": "3 ct"
+            },
+            {
+                "Name": "Cucumber",
+                "Price": "$065",
+                "Size/Weight": "1 each"
+            },
+            {
+                "Name": "Simply Nature Organic Baby Arugula",
+                "Price": "$319",
+                "Size/Weight": "5 oz"
+            },
+            {
+                "Name": "Baby Bella Mushrooms, Package",
+                "Price": "$165",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Little Salad Bar Flat Leaf Spinach",
+                "Price": "$199",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Yellow Onions, Bag",
+                "Price": "$239",
+                "Size/Weight": "3 lb"
+            },
+            {
+                "Name": "Baby Peeled Carrots, Package",
+                "Price": "$105",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Broccoli Crowns",
+                "Price": "$215",
+                "Size/Weight": "$2.15 / lb"
+            },
+            {
+                "Name": "Green Onions, Bag",
+                "Price": "$105",
+                "Size/Weight": "5.5 oz"
+            },
+            {
+                "Name": "Romaine Hearts, Bag",
+                "Price": "$375",
+                "Size/Weight": "3 ct"
+            },
+            {
+                "Name": "Little Salad Bar Shredded Lettuce",
+                "Price": "$209",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Sweet Potatoes, Bag",
+                "Price": "$285",
+                "Size/Weight": "3 lb"
+            },
+            {
+                "Name": "Cilantro",
+                "Price": "$089",
+                "Size/Weight": "1 each"
+            },
+            {
+                "Name": "Brussels Sprouts, Package",
+                "Price": "$255",
+                "Size/Weight": "1 lb"
+            },
+            {
+                "Name": "Asparagus, Package",
+                "Price": "$299",
+                "Size/Weight": "1 lb bunch"
+            },
+            {
+                "Name": "Iceberg Lettuce",
+                "Price": "$215",
+                "Size/Weight": "1 each"
+            },
+            {
+                "Name": "Green Peppers, Package",
+                "Price": "$219",
+                "Size/Weight": "3 ct"
+            },
+            {
+                "Name": "Carrots, Package",
+                "Price": "$139",
+                "Size/Weight": "2 lb container"
+            },
+            {
+                "Name": "Red Onions, Bag",
+                "Price": "$219",
+                "Size/Weight": "2 lb"
+            },
+            {
+                "Name": "Sliced White Mushrooms, Package",
+                "Price": "$155",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Little Salad Bar Garden Salad",
+                "Price": "$215",
+                "Size/Weight": "12 oz"
+            },
+            {
+                "Name": "Yellow Potatoes, Bag",
+                "Price": "$465",
+                "Size/Weight": "5 lb"
+            },
+            {
+                "Name": "Garlic, Package",
+                "Price": "$139",
+                "Size/Weight": "3 ct"
+            },
+            {
+                "Name": "Snacking Tomatoes on the Vine, Package",
+                "Price": "$385",
+                "Size/Weight": "12 oz"
+            },
+            {
+                "Name": "Vidalia Onions, Bag",
+                "Price": "$245",
+                "Size/Weight": "2 lb"
+            },
+            {
+                "Name": "Sweet Corn, Package",
+                "Price": "$309",
+                "Size/Weight": "4 ct"
+            },
+            {
+                "Name": "Sugar Snap Peas, Package",
+                "Price": "$265",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Baking Potatoes, Bag",
+                "Price": "$359",
+                "Size/Weight": "5 lb"
+            },
+            {
+                "Name": "Celery, Package",
+                "Price": "$205",
+                "Size/Weight": "1 lb container"
+            },
+            {
+                "Name": "Cherub Grape Tomatoes, Package",
+                "Price": "$265",
+                "Size/Weight": "10 oz"
+            },
+            {
+                "Name": "Portabella Cap Mushrooms, Package",
+                "Price": "$245",
+                "Size/Weight": "6 oz"
+            },
+            {
+                "Name": "Seedless Cucumber",
+                "Price": "$105",
+                "Size/Weight": "1 each"
+            },
+            {
+                "Name": "Zucchini, Package",
+                "Price": "$218",
+                "Size/Weight": "$1.45 / lb"
+            },
+            {
+                "Name": "Ginger Root, Package",
+                "Price": "$235",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Radishes, Package",
+                "Price": "$185",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Grape Tomatoes, Package",
+                "Price": "$209",
+                "Size/Weight": "10 oz"
+            },
+            {
+                "Name": "Bite Size Yellow Potatoes, Bag",
+                "Price": "$265",
+                "Size/Weight": "24 oz"
+            },
+            {
+                "Name": "Little Salad Bar Coleslaw Classic",
+                "Price": "$199",
+                "Size/Weight": "14 oz"
+            },
+            {
+                "Name": "Bite Size Medley Potatoes, Bag",
+                "Price": "$265",
+                "Size/Weight": "24 oz"
+            }
+        ]
+    },
+    {
+        "Category": "Best sellers",
+        "Items": [
+            {
+                "Name": "Bananas",
+                "Price": "$016",
+                "Size/Weight": "$0.49 / lb"
+            },
+            {
+                "Name": "Breakfast Best Heat 'N Serve Sausage Links",
+                "Price": "$215",
+                "Size/Weight": "6.4 oz"
+            },
+            {
+                "Name": "Goldhen Grade A Large Eggs",
+                "Price": "$305",
+                "Size/Weight": "12 ct"
+            },
+            {
+                "Name": "CHOMPS Chomplings Original Beef",
+                "Price": "$785",
+                "Size/Weight": "6 x 3 oz"
+            },
+            {
+                "Name": "Bomb Pop Original Popsicle",
+                "Price": "$519",
+                "Size/Weight": "12 ct"
+            },
+            {
+                "Name": "Mama Cozzi's Pizza Kitchen Garlic Texas Toast",
+                "Price": "$275",
+                "Size/Weight": "11.25 oz"
+            },
+            {
+                "Name": "Happy Farms Cream Cheese",
+                "Price": "$185",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Friendly Farms Whole Milk",
+                "Price": "$329",
+                "Size/Weight": "1 gal"
+            },
+            {
+                "Name": "Cheez-It Original Crackers",
+                "Price": "$339",
+                "Size/Weight": "7 oz"
+            },
+            {
+                "Name": "Wonder Chocolate Frosted Mini Donuts",
+                "Price": "$249",
+                "Size/Weight": "10.5 oz"
+            },
+            {
+                "Name": "Multi-Colored Peppers, Package",
+                "Price": "$285",
+                "Size/Weight": "3 ct"
+            },
+            {
+                "Name": "PurAqua Purified Water",
+                "Price": "$355",
+                "Size/Weight": "24 x 16.9 fl oz"
+            },
+            {
+                "Name": "Countryside Creamery Salted Butter Quarters",
+                "Price": "$389",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Mentos Spearmint Gum",
+                "Price": "$485",
+                "Size/Weight": "50 ct"
+            },
+            {
+                "Name": "Friendly Farms Sour Cream",
+                "Price": "$205",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Happy Farms String Cheese",
+                "Price": "$349",
+                "Size/Weight": "12 oz"
+            },
+            {
+                "Name": "L'oven Fresh Italian Bread",
+                "Price": "$245",
+                "Size/Weight": "20 oz"
+            },
+            {
+                "Name": "Season's Choice Steamable Frozen Broccoli Florets",
+                "Price": "$149",
+                "Size/Weight": "12 oz"
+            },
+            {
+                "Name": "Kirkwood Chicken Fries",
+                "Price": "$585",
+                "Size/Weight": "24 oz"
+            },
+            {
+                "Name": "Simply Nature Organic Grass Fed 85/15 Ground Beef",
+                "Price": "$549",
+                "Size/Weight": "1 lb"
+            },
+            {
+                "Name": "Little Salad Bar Caesar Salad",
+                "Price": "$329",
+                "Size/Weight": "10.5 oz"
+            },
+            {
+                "Name": "Breakfast Best Buttermilk Pancakes",
+                "Price": "$505",
+                "Size/Weight": "32 oz"
+            },
+            {
+                "Name": "Reggano Tomato, Basil & Garlic Pasta Sauce",
+                "Price": "$175",
+                "Size/Weight": "24 oz"
+            },
+            {
+                "Name": "Season's Choice Seasoned French Fries",
+                "Price": "$355",
+                "Size/Weight": "32 oz"
+            },
+            {
+                "Name": "Friendly Farms Heavy Whipping Cream",
+                "Price": "$585",
+                "Size/Weight": "32 fl oz"
+            },
+            {
+                "Name": "Cheese Club Shells and Cheese",
+                "Price": "$175",
+                "Size/Weight": "12 oz"
+            },
+            {
+                "Name": "Fresh Family Pack Chicken Breasts",
+                "Price": "$1145",
+                "Size/Weight": "$2.29 / lb"
+            },
+            {
+                "Name": "Happy Harvest Whole Kernel Corn",
+                "Price": "$095",
+                "Size/Weight": "15.25 oz"
+            },
+            {
+                "Name": "Nature's Nectar 100% Apple Juice",
+                "Price": "$209",
+                "Size/Weight": "64 fl oz"
+            },
+            {
+                "Name": "Reggano Rotini",
+                "Price": "$139",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Friendly Farms Moo Tubes Strawberry and Blueberry Yogurt",
+                "Price": "$239",
+                "Size/Weight": "2 oz"
+            },
+            {
+                "Name": "Mama Cozzi's Pizza Kitchen",
+                "Price": "$329",
+                "Size/Weight": "14.3 oz"
+            },
+            {
+                "Name": "L'oven Fresh Hamburger Buns",
+                "Price": "$165",
+                "Size/Weight": "11 oz"
+            },
+            {
+                "Name": "L'oven Fresh Plain Bagels",
+                "Price": "$219",
+                "Size/Weight": "20 oz"
+            },
+            {
+                "Name": "Casa Mamita Taco Seasoning Mix",
+                "Price": "$065",
+                "Size/Weight": "1 oz"
+            }
+        ]
+    },
+    {
+        "Category": "Snacks",
+        "Items": [
+            {
+                "Name": "Millville Chocolate Chip Chewy Dipped Granola Bar",
+                "Price": "$209",
+                "Size/Weight": "6 ct"
+            },
+            {
+                "Name": "Clancy's Restaurant Style Tortilla Chips",
+                "Price": "$249",
+                "Size/Weight": "13 oz"
+            },
+            {
+                "Name": "Clancy's Wavy Potato Chips",
+                "Price": "$219",
+                "Size/Weight": "10 oz"
+            },
+            {
+                "Name": "CHOMPS Chomplings Original Beef",
+                "Price": "$785",
+                "Size/Weight": "6 x 3 oz"
+            },
+            {
+                "Name": "Cheez-It Original Crackers",
+                "Price": "$339",
+                "Size/Weight": "7 oz"
+            },
+            {
+                "Name": "Savoritz Saltines",
+                "Price": "$205",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Little Debbie Oatmeal Creme Pies",
+                "Price": "$355",
+                "Size/Weight": "12 ct"
+            },
+            {
+                "Name": "Benton's Fudge Striped Shortbread Cookies",
+                "Price": "$309",
+                "Size/Weight": "13 oz"
+            },
+            {
+                "Name": "Simply Nature White Cheddar Puffs",
+                "Price": "$345",
+                "Size/Weight": "4 oz"
+            },
+            {
+                "Name": "Clancy's Original Kettle Chips",
+                "Price": "$235",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Ritz Peanut Butter Sandwich Crackers",
+                "Price": "$379",
+                "Size/Weight": "8 x 1.38 oz"
+            },
+            {
+                "Name": "Baker's Treat Glazed Honey Buns",
+                "Price": "$275",
+                "Size/Weight": "10.5 oz"
+            },
+            {
+                "Name": "Clancy's Original Pretzel Slims",
+                "Price": "$255",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Savoritz Golden Rounds",
+                "Price": "$265",
+                "Size/Weight": "13.7 oz"
+            },
+            {
+                "Name": "CHOMPS Chomplings Original Jalapeno Beef",
+                "Price": "$649",
+                "Size/Weight": "6 x 3 oz"
+            },
+            {
+                "Name": "Baker's Treat Chocolate Chip Mini Muffins",
+                "Price": "$309",
+                "Size/Weight": "8.25 oz"
+            },
+            {
+                "Name": "Lunch Buddies Chocolate Pudding Cups",
+                "Price": "$205",
+                "Size/Weight": "4 x 3.25 oz"
+            },
+            {
+                "Name": "Clancy's Veggie Straws",
+                "Price": "$275",
+                "Size/Weight": "7 oz"
+            },
+            {
+                "Name": "SunChips Harvest Cheddar Whole Grain SunChips",
+                "Price": "$485",
+                "Size/Weight": "7 oz"
+            },
+            {
+                "Name": "Clancy's Pretzel Minis",
+                "Price": "$219",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Clancy's Pretzel Sticks",
+                "Price": "$219",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Simms Turkey Sausage Snack Sticks",
+                "Price": "$529",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Senor Rico Rice Pudding 4 pk",
+                "Price": "$385",
+                "Size/Weight": "4 x 3.75 oz"
+            },
+            {
+                "Name": "Savoritz",
+                "Price": "$515",
+                "Size/Weight": "19 oz"
+            },
+            {
+                "Name": "Benton's Graham Crackers",
+                "Price": "$285",
+                "Size/Weight": "14.4 oz"
+            },
+            {
+                "Name": "Savoritz Clubhouse Crackers",
+                "Price": "$365",
+                "Size/Weight": "13.7 oz"
+            },
+            {
+                "Name": "Nabisco Party Size Oreo Original",
+                "Price": "$715",
+                "Size/Weight": "24.16 oz"
+            },
+            {
+                "Name": "Clancy's Cheese Puffs",
+                "Price": "$215",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Clancy's Peanut Butter Filled Pretzel Pieces",
+                "Price": "$505",
+                "Size/Weight": "24 oz"
+            },
+            {
+                "Name": "Clancy's Sea Salt and Vinegar Kettle Chips",
+                "Price": "$235",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "CHOMPS Original Beef Sticks",
+                "Price": "$275",
+                "Size/Weight": "1.15 oz"
+            },
+            {
+                "Name": "Clancy's Barbecue Potato Chips",
+                "Price": "$219",
+                "Size/Weight": "9.5 oz"
+            },
+            {
+                "Name": "Benton's Vanilla Wafers",
+                "Price": "$299",
+                "Size/Weight": "11 oz"
+            },
+            {
+                "Name": "Clancy's Pub Style Seasoned Pretzels",
+                "Price": "$245",
+                "Size/Weight": "12 oz"
+            },
+            {
+                "Name": "CHOMPS Jalapeno Beef Sticks",
+                "Price": "$275",
+                "Size/Weight": "1.15 oz"
+            },
+            {
+                "Name": "Simply Nature Organic Blue Corn Tortilla Chips",
+                "Price": "$235",
+                "Size/Weight": "8.25 oz"
+            },
+            {
+                "Name": "Millville Strawberry Fruit & Grain Bars",
+                "Price": "$249",
+                "Size/Weight": "8 ct"
+            },
+            {
+                "Name": "Clancy's Jalapeno Kettle Chips",
+                "Price": "$235",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Nabisco Handi Snacks Ritz",
+                "Price": "$689",
+                "Size/Weight": "10 oz"
+            },
+            {
+                "Name": "Clancy's Movie Theater Butter Microwave Popcorn",
+                "Price": "$595",
+                "Size/Weight": "2.5 oz"
+            },
+            {
+                "Name": "Simply Nature Organic Yellow Corn Tortilla Chips",
+                "Price": "$309",
+                "Size/Weight": "11 oz"
+            },
+            {
+                "Name": "Benton's Caramel Coconut Fudge Cookies",
+                "Price": "$295",
+                "Size/Weight": "8.5 oz"
+            },
+            {
+                "Name": "Nabisco Party Size Double Stuf Oreo",
+                "Price": "$715",
+                "Size/Weight": "24.95"
+            },
+            {
+                "Name": "Clancy's Bite Size Tortilla Chips",
+                "Price": "$249",
+                "Size/Weight": "13 oz"
+            },
+            {
+                "Name": "Simply Nature Organic Fruit Snacks",
+                "Price": "$585",
+                "Size/Weight": "9.6 oz"
+            },
+            {
+                "Name": "Fit & Active Cheddar Rice Snacks",
+                "Price": "$475",
+                "Size/Weight": "6 oz"
+            },
+            {
+                "Name": "Pringles Sour Cream & Onion Pringles Party Stacks",
+                "Price": "$329",
+                "Size/Weight": "7.1 oz"
+            },
+            {
+                "Name": "Lunch Buddies Mandarin Fruit Cups in Juice",
+                "Price": "$309",
+                "Size/Weight": "4 x 4 oz"
+            },
+            {
+                "Name": "Clancy's Big Dipper Tortilla Chips",
+                "Price": "$249",
+                "Size/Weight": "10 oz"
+            },
+            {
+                "Name": "Lunch Buddies Vanilla Pudding Cups",
+                "Price": "$205",
+                "Size/Weight": "3.2 oz"
+            },
+            {
+                "Name": "Black Forest Fruit Snacks",
+                "Price": "$1015",
+                "Size/Weight": "28.8 oz"
+            },
+            {
+                "Name": "Clancy's Cheddar and Sour Cream Ridged Potato Chip",
+                "Price": "$219",
+                "Size/Weight": "9 oz"
+            },
+            {
+                "Name": "Pringles Original Pringles Party Stacks",
+                "Price": "$329",
+                "Size/Weight": "6.8 oz"
+            },
+            {
+                "Name": "M&M's Peanut Sharing",
+                "Price": "$609",
+                "Size/Weight": "10.05 oz"
+            },
+            {
+                "Name": "Mariquitas Original Plantain Chips",
+                "Price": "$329",
+                "Size/Weight": "5 oz"
+            },
+            {
+                "Name": "Perfect Bar Dark Chocolate Chip Peanut Butter Perfect Bar",
+                "Price": "$385",
+                "Size/Weight": "2.3 oz"
+            },
+            {
+                "Name": "Pringles Cheddar Cheese Pringles Party Stacks",
+                "Price": "$329",
+                "Size/Weight": "7.1 oz"
+            },
+            {
+                "Name": "Perfect Bar Coconut Peanut Butter Protein Bar",
+                "Price": "$385",
+                "Size/Weight": "2.5 oz"
+            },
+            {
+                "Name": "Perfect Bar Chocolate Chip Cookie Dough Protein Bar",
+                "Price": "$385",
+                "Size/Weight": "2.2 oz"
+            },
+            {
+                "Name": "M&M's M&M Milk Sharing",
+                "Price": "$605",
+                "Size/Weight": "10 oz"
+            },
+            {
+                "Name": "Mariquitas Lime Plantain Chips",
+                "Price": "$329",
+                "Size/Weight": "4.5 oz"
+            },
+            {
+                "Name": "Mars Chocolate Bar",
+                "Price": "$195",
+                "Size/Weight": "1.86 oz"
+            },
+            {
+                "Name": "M&M's PB sharing",
+                "Price": "$609",
+                "Size/Weight": "9 oz"
+            },
+            {
+                "Name": "Nerds Rainbow Gummy Clusters",
+                "Price": "$415",
+                "Size/Weight": "8 oz"
+            }
+        ]
+    },
+    {
+        "Category": "Frozen snacks",
+        "Items": [
+            {
+                "Name": "Season's Choice Potato Puffs/Cripsy Tots",
+                "Price": "$355",
+                "Size/Weight": "32 oz"
+            },
+            {
+                "Name": "Season's Choice Crinkle Cut Potatoes",
+                "Price": "$355",
+                "Size/Weight": "32 oz"
+            },
+            {
+                "Name": "Season's Choice Steak Fries",
+                "Price": "$355",
+                "Size/Weight": "28 oz"
+            },
+            {
+                "Name": "Bremer Regular Corn Dogs",
+                "Price": "$485",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Bremer Potato and Cheddar Pierogis",
+                "Price": "$305",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Fusia Asian Inspirations Chicken Egg Rolls",
+                "Price": "$375",
+                "Size/Weight": "4 ct"
+            },
+            {
+                "Name": "Mama Cozzi's Pizza Kitchen Pepperoni Pizza Snacks 90ct",
+                "Price": "$695",
+                "Size/Weight": "45 oz"
+            },
+            {
+                "Name": "Casa Mamita Chicken & Cheese Taquitos",
+                "Price": "$675",
+                "Size/Weight": "20 oz"
+            },
+            {
+                "Name": "Fusia Asian Inspirations Pork Egg Rolls",
+                "Price": "$375",
+                "Size/Weight": "10.8 oz"
+            },
+            {
+                "Name": "Season's Choice Whole Onion Rings",
+                "Price": "$425",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Fusia Asian Inspirations Chicken Potstickers",
+                "Price": "$439",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Season's Choice Seasoned French Fries",
+                "Price": "$355",
+                "Size/Weight": "32 oz"
+            },
+            {
+                "Name": "Mama Cozzi's Pizza Kitchen Pepperoni Pizza Bagels",
+                "Price": "$659",
+                "Size/Weight": "28 oz"
+            },
+            {
+                "Name": "Mama Cozzi's Pizza Kitchen Toasted Cheese Ravioli",
+                "Price": "$579",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Appetitos Cream Cheese Stuffed Jalapenos",
+                "Price": "$409",
+                "Size/Weight": "11 oz"
+            },
+            {
+                "Name": "Bremer Chicken Pita Melt",
+                "Price": "$549",
+                "Size/Weight": "15 oz"
+            },
+            {
+                "Name": "Simply Nature Sweet Potato Kids Bites",
+                "Price": "$519",
+                "Size/Weight": "12 oz box"
+            },
+            {
+                "Name": "Mama Cozzi's Pizza Kitchen Three Cheese Mini Pizza Bagels",
+                "Price": "$659",
+                "Size/Weight": "28 oz"
+            },
+            {
+                "Name": "Fusia Asian Inspirations Veggie Spring Rolls",
+                "Price": "$489",
+                "Size/Weight": "10 oz"
+            },
+            {
+                "Name": "Season's Choice Loaded Potato Tots",
+                "Price": "$429",
+                "Size/Weight": "7.62 oz"
+            },
+            {
+                "Name": "Fusia Asian Inspirations Cream Cheese Wonton",
+                "Price": "$369",
+                "Size/Weight": "6 oz"
+            },
+            {
+                "Name": "Fusia Asian Inspirations Mini Wonton - Pork",
+                "Price": "$689",
+                "Size/Weight": "24 oz"
+            },
+            {
+                "Name": "Appetitos Mozzarella Sticks",
+                "Price": "$409",
+                "Size/Weight": "11 oz"
+            },
+            {
+                "Name": "Bremer Angus Cheeseburger Pita Melt",
+                "Price": "$549",
+                "Size/Weight": "13.5 oz"
+            },
+            {
+                "Name": "Fusia Asian Inspirations Mini Wonton - Chicken",
+                "Price": "$689",
+                "Size/Weight": "24 oz"
+            },
+            {
+                "Name": "Lunch Buddies Crustless PB&J Sandwich",
+                "Price": "$495",
+                "Size/Weight": "8.8 oz"
+            },
+            {
+                "Name": "Fusia Asian Inspirations Pork Potstickers",
+                "Price": "$439",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Fusia Asian Inspirations Shrimp Spring Rolls",
+                "Price": "$489",
+                "Size/Weight": "10 oz"
+            },
+            {
+                "Name": "Bremer Mini Corndogs",
+                "Price": "$649",
+                "Size/Weight": "26.8 oz"
+            },
+            {
+                "Name": "Hot Pockets Hot Pockets Pep 4 pack",
+                "Price": "$539",
+                "Size/Weight": "18 oz"
+            },
+            {
+                "Name": "Fusia Asian Inspirations Beef Mandu",
+                "Price": "$689",
+                "Size/Weight": "20 oz"
+            },
+            {
+                "Name": "Appetitos Mac n Cheese Bites",
+                "Price": "$385",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Simply Nature Broccoli Kids Bites",
+                "Price": "$519",
+                "Size/Weight": "12 oz box"
+            },
+            {
+                "Name": "Fusia Asian Inspirations Crab Rangoon",
+                "Price": "$369",
+                "Size/Weight": "6 oz"
+            },
+            {
+                "Name": "Appetitos Loaded Potato Skins",
+                "Price": "$385",
+                "Size/Weight": "8.5 oz"
+            }
+        ]
+    },
+    {
+        "Category": "Cheese",
+        "Items": [
+            {
+                "Name": "Friendly Farms Regular Cottage Cheese",
+                "Price": "$329",
+                "Size/Weight": "24 oz"
+            },
+            {
+                "Name": "Happy Farms String Cheese",
+                "Price": "$349",
+                "Size/Weight": "12 oz"
+            },
+            {
+                "Name": "Happy Farms Shredded Mexican Cheese",
+                "Price": "$319",
+                "Size/Weight": "12 oz"
+            },
+            {
+                "Name": "Happy Farms Colby Jack Cheese Snack Stick",
+                "Price": "$365",
+                "Size/Weight": "9 oz"
+            },
+            {
+                "Name": "Happy Farms Mild Cheddar Cheese Snack Sticks",
+                "Price": "$365",
+                "Size/Weight": "9 oz"
+            },
+            {
+                "Name": "Happy Farms Shredded Colby Jack Cheese",
+                "Price": "$319",
+                "Size/Weight": "12 oz"
+            },
+            {
+                "Name": "Emporium Selection Sriracha Gouda",
+                "Price": "$495",
+                "Size/Weight": "6 oz"
+            },
+            {
+                "Name": "Happy Farms Deli Sliced Colby Jack Cheese",
+                "Price": "$219",
+                "Size/Weight": "7.5 oz"
+            },
+            {
+                "Name": "Happy Farms Shredded Mozzarella Cheese",
+                "Price": "$395",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Emporium Selection Original Bread Cheese",
+                "Price": "$439",
+                "Size/Weight": "6 oz"
+            },
+            {
+                "Name": "Emporium Selection Spicy Smoked Gouda",
+                "Price": "$525",
+                "Size/Weight": "7 oz"
+            },
+            {
+                "Name": "Happy Farms Neufchatel Cheese",
+                "Price": "$185",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Emporium Selection Apple Smoked Gouda",
+                "Price": "$525",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Emporium Selection Fresh Mozzarella Pre-Sliced Log",
+                "Price": "$365",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Emporium Selection Apple Smoked Cheddar",
+                "Price": "$525",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Happy Farms Shredded Sharp Cheddar Cheese",
+                "Price": "$319",
+                "Size/Weight": "12 oz"
+            },
+            {
+                "Name": "Emporium Selection Shredded Parmesan Cheese",
+                "Price": "$329",
+                "Size/Weight": "5 oz"
+            },
+            {
+                "Name": "Emporium Selection Apple Smoked Gruyere",
+                "Price": "$525",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Emporium Selection Garlic Bread Cheese",
+                "Price": "$439",
+                "Size/Weight": "6 oz"
+            },
+            {
+                "Name": "Emporium Selection Bacon Bread Cheese",
+                "Price": "$439",
+                "Size/Weight": "6 oz"
+            },
+            {
+                "Name": "Emporium Selection Fresh Mozzarella Ball",
+                "Price": "$365",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Friendly Farms Low Fat Cottage Cheese",
+                "Price": "$329",
+                "Size/Weight": "24 oz"
+            },
+            {
+                "Name": "Happy Farms Shredded Italian Blend Cheese",
+                "Price": "$319",
+                "Size/Weight": "12 oz"
+            },
+            {
+                "Name": "Happy Farms Deli Sliced Pepper Jack Cheese",
+                "Price": "$219",
+                "Size/Weight": "7.5 oz"
+            },
+            {
+                "Name": "Happy Farms Light String Cheese",
+                "Price": "$349",
+                "Size/Weight": "10 oz"
+            },
+            {
+                "Name": "Happy Farms Shredded Triple Cheddar Cheese",
+                "Price": "$319",
+                "Size/Weight": "12 oz"
+            },
+            {
+                "Name": "Happy Farms Deli Sliced Swiss Cheese",
+                "Price": "$219",
+                "Size/Weight": "7 oz"
+            },
+            {
+                "Name": "Happy Farms Shredded Pepper Jack Cheese",
+                "Price": "$319",
+                "Size/Weight": "12 oz"
+            },
+            {
+                "Name": "Happy Farms Shredded Mild Cheddar Cheese",
+                "Price": "$395",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Happy Farms Shredded Taco Style Cheese",
+                "Price": "$319",
+                "Size/Weight": "12 oz"
+            },
+            {
+                "Name": "Happy Farms Shredded 2% Milk Sharp Cheddar Cheese",
+                "Price": "$319",
+                "Size/Weight": "11 oz"
+            },
+            {
+                "Name": "Simply Nature Organic String Cheese",
+                "Price": "$479",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Reggano Grated Parmesan Cheese",
+                "Price": "$375",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Happy Farms Habanero Jack Cheese Snack Stick",
+                "Price": "$395",
+                "Size/Weight": "9 oz"
+            },
+            {
+                "Name": "Emporium Selection Hot Honey Gouda",
+                "Price": "$495",
+                "Size/Weight": "6 oz"
+            },
+            {
+                "Name": "Happy Farms Deli Sliced Muenster Cheese",
+                "Price": "$219",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Happy Farms Colby Jack Cheese Block",
+                "Price": "$219",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Emporium Selection Aged Reserve White Cheddar Cheese",
+                "Price": "$329",
+                "Size/Weight": "10 oz"
+            },
+            {
+                "Name": "Happy Farms Gouda Cheese Snack Sticks",
+                "Price": "$395",
+                "Size/Weight": "9 oz"
+            },
+            {
+                "Name": "Happy Farms Deli Sliced Provolone Cheese",
+                "Price": "$219",
+                "Size/Weight": "8 oz"
+            }
+        ]
+    },
+    {
+        "Category": "Breakfast",
+        "Items": [
+            {
+                "Name": "Millville Fruit Rounds",
+                "Price": "$275",
+                "Size/Weight": "12.2 oz"
+            },
+            {
+                "Name": "Millville Buttermilk Pancake Mix",
+                "Price": "$219",
+                "Size/Weight": "32 oz"
+            },
+            {
+                "Name": "Millville Cinnamon Brown Sugar Toaster Tarts",
+                "Price": "$319",
+                "Size/Weight": "12 ct"
+            },
+            {
+                "Name": "Kellogg's Froot Loops",
+                "Price": "$605",
+                "Size/Weight": "16.6 oz"
+            },
+            {
+                "Name": "Millville Strawberry Toaster Tarts, 12 ct",
+                "Price": "$319",
+                "Size/Weight": "12 ct"
+            },
+            {
+                "Name": "Millville Oats & Honey Granola",
+                "Price": "$309",
+                "Size/Weight": "14 oz"
+            },
+            {
+                "Name": "Millville",
+                "Price": "$299",
+                "Size/Weight": "12 oz"
+            },
+            {
+                "Name": "General Mills Honey Nut Cheerios",
+                "Price": "$489",
+                "Size/Weight": "15.4 oz"
+            },
+            {
+                "Name": "Millville Oats, Honey & Raisin Granola",
+                "Price": "$309",
+                "Size/Weight": "14 oz"
+            },
+            {
+                "Name": "Millville Chocolate Fudge Toaster Tarts",
+                "Price": "$319",
+                "Size/Weight": "12 ct"
+            },
+            {
+                "Name": "Millville Quick Oats",
+                "Price": "$485",
+                "Size/Weight": "42 oz"
+            },
+            {
+                "Name": "General Mills Cinnamon Toast Crunch",
+                "Price": "$535",
+                "Size/Weight": "16.8 oz"
+            },
+            {
+                "Name": "Millville Frosted Shredded Wheat 18oz",
+                "Price": "$265",
+                "Size/Weight": "18 oz"
+            },
+            {
+                "Name": "Millville Honey Graham Squares",
+                "Price": "$359",
+                "Size/Weight": "12 oz"
+            },
+            {
+                "Name": "Millville Old Fashioned Oats",
+                "Price": "$485",
+                "Size/Weight": "42 oz"
+            },
+            {
+                "Name": "Millville Cinnamon Crunch Squares",
+                "Price": "$419",
+                "Size/Weight": "19.3 oz"
+            },
+            {
+                "Name": "Kellogg's Frosted Strawberry Pop Tarts",
+                "Price": "$479",
+                "Size/Weight": "12 ct"
+            },
+            {
+                "Name": "Millville Family Size Honey Nut Crispy Oats",
+                "Price": "$365",
+                "Size/Weight": "19.5 oz"
+            },
+            {
+                "Name": "Millville Crunchy Granola Raisin Bran Crunch",
+                "Price": "$325",
+                "Size/Weight": "18.2 oz"
+            },
+            {
+                "Name": "Millville Oats & Honey Protein Crunchy Granola",
+                "Price": "$385",
+                "Size/Weight": "11 oz"
+            },
+            {
+                "Name": "Millville Buttermilk Protein Pancake Mix",
+                "Price": "$495",
+                "Size/Weight": "20 oz"
+            },
+            {
+                "Name": "Millville Oats & Dark Chocolate Protein Crunchy Granola",
+                "Price": "$385",
+                "Size/Weight": "11 oz"
+            },
+            {
+                "Name": "Millville Maple and Brown Sugar Instant Oatmeal",
+                "Price": "$219",
+                "Size/Weight": "15.1 oz"
+            },
+            {
+                "Name": "Millville Cocoa Peanut Butter Puffs",
+                "Price": "$375",
+                "Size/Weight": "13 oz"
+            },
+            {
+                "Name": "Millville Rice Squares",
+                "Price": "$319",
+                "Size/Weight": "12.8 oz"
+            },
+            {
+                "Name": "Simply Nature Dark Chocolate Sea Salt Super Food Granola",
+                "Price": "$395",
+                "Size/Weight": "11 oz"
+            },
+            {
+                "Name": "Millville Fruit & Cream Oatmeal Variety Pack",
+                "Price": "$219",
+                "Size/Weight": "10.5 oz"
+            },
+            {
+                "Name": "Millville Honey Crunch 'n Oats Almond",
+                "Price": "$325",
+                "Size/Weight": "18 oz"
+            },
+            {
+                "Name": "Millville Family Size Frosted Flakes",
+                "Price": "$439",
+                "Size/Weight": "26.8 oz"
+            },
+            {
+                "Name": "Simply Nature Organic Oats & Honey Granola",
+                "Price": "$475",
+                "Size/Weight": "12 oz"
+            },
+            {
+                "Name": "Millville Raisin Bran",
+                "Price": "$275",
+                "Size/Weight": "16.6 oz"
+            },
+            {
+                "Name": "Fit & Active Vitality with Red Berries",
+                "Price": "$315",
+                "Size/Weight": "11.2 oz"
+            },
+            {
+                "Name": "Millville Blueberry Frosted Shredded Wheat",
+                "Price": "$315",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Millville Instant Oatmeal Variety Pack",
+                "Price": "$219",
+                "Size/Weight": "13.7 oz"
+            },
+            {
+                "Name": "Millville Crispy Oats",
+                "Price": "$209",
+                "Size/Weight": "12 oz"
+            },
+            {
+                "Name": "Simply Nature Organic Coconut Chia Granola",
+                "Price": "$375",
+                "Size/Weight": "12.3 oz"
+            },
+            {
+                "Name": "Jiffy Pancake Mix",
+                "Price": "$299",
+                "Size/Weight": "32 oz"
+            },
+            {
+                "Name": "Millville Strawberry Frosted Shredded Wheat",
+                "Price": "$315",
+                "Size/Weight": "16.3 oz"
+            },
+            {
+                "Name": "Millville Corn Squares",
+                "Price": "$319",
+                "Size/Weight": "14 oz"
+            },
+            {
+                "Name": "Millville Honey Crunch 'n Oats Original",
+                "Price": "$325",
+                "Size/Weight": "18 oz"
+            },
+            {
+                "Name": "Nature Valley Chocolate Chip Muffin Bar",
+                "Price": "$339",
+                "Size/Weight": "5 ct"
+            }
+        ]
+    },
+    {
+        "Category": "Seasonal fruit",
+        "Items": [
+            {
+                "Name": "Strawberries, Package",
+                "Price": "$259",
+                "Size/Weight": "1 lb"
+            },
+            {
+                "Name": "Blueberries, Package",
+                "Price": "$269",
+                "Size/Weight": "1 pt"
+            },
+            {
+                "Name": "Cantaloupe",
+                "Price": "$229",
+                "Size/Weight": "1 each"
+            },
+            {
+                "Name": "Blackberries, Package",
+                "Price": "$245",
+                "Size/Weight": "6 oz"
+            },
+            {
+                "Name": "Peaches, Bag",
+                "Price": "$355",
+                "Size/Weight": "2 lb"
+            },
+            {
+                "Name": "Raspberries, Package",
+                "Price": "$299",
+                "Size/Weight": "6 oz"
+            },
+            {
+                "Name": "Organic Strawberries, Package",
+                "Price": "$355",
+                "Size/Weight": "1 lb container"
+            },
+            {
+                "Name": "Red Cherries, Bag",
+                "Price": "$538",
+                "Size/Weight": "$2.69 / lb"
+            },
+            {
+                "Name": "Nectarines, Bag",
+                "Price": "$375",
+                "Size/Weight": "2 lb"
+            },
+            {
+                "Name": "Plums, Bag",
+                "Price": "$385",
+                "Size/Weight": "2 lb"
+            },
+            {
+                "Name": "Organic Blueberries, Package",
+                "Price": "$409",
+                "Size/Weight": "1 pint container"
+            },
+            {
+                "Name": "Jumbo Blueberries, Package",
+                "Price": "$549",
+                "Size/Weight": "9.8 oz"
+            },
+            {
+                "Name": "Little Salad Bar Mango Slices, Package",
+                "Price": "$549",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Seedless Watermelon",
+                "Price": "$515",
+                "Size/Weight": "1 each"
+            },
+            {
+                "Name": "Little Salad Bar Watermelon Spears, Package",
+                "Price": "$429",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Cherry",
+                "Price": "$175",
+                "Size/Weight": "16.9 fl oz"
+            },
+            {
+                "Name": "Cantaloupe Chunks, Package",
+                "Price": "$439",
+                "Size/Weight": "16 oz"
+            }
+        ]
+    },
+    {
+        "Category": "Baking and cooking",
+        "Items": [
+            {
+                "Name": "Baker's Corner Hot Honey Cornbread Mix",
+                "Price": "$249",
+                "Size/Weight": "13.5 oz"
+            },
+            {
+                "Name": "Jell-O Classic Cheesecake",
+                "Price": "$495",
+                "Size/Weight": "11.1 oz"
+            },
+            {
+                "Name": "Casa Mamita Taco Seasoning Mix",
+                "Price": "$065",
+                "Size/Weight": "1 oz"
+            },
+            {
+                "Name": "Knorr Granulated Bouillon",
+                "Price": "$969",
+                "Size/Weight": "32 oz"
+            },
+            {
+                "Name": "Stonemill Garlic Powder",
+                "Price": "$109",
+                "Size/Weight": "3.12 oz"
+            },
+            {
+                "Name": "Baker's Corner 4 lb. Granulated Sugar",
+                "Price": "$385",
+                "Size/Weight": "4 lb"
+            },
+            {
+                "Name": "Bake House Creations Cinnamon Rolls with Icing",
+                "Price": "$239",
+                "Size/Weight": "8 ct"
+            },
+            {
+                "Name": "Bake House Creations Jumbo Flaky Biscuits",
+                "Price": "$209",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Baker's Corner Brown Sugar",
+                "Price": "$245",
+                "Size/Weight": "32 oz"
+            },
+            {
+                "Name": "Millville Original Pancake Syrup",
+                "Price": "$285",
+                "Size/Weight": "24 fl oz"
+            },
+            {
+                "Name": "Baker's Corner Baking Soda",
+                "Price": "$099",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Priano Extra Virgin Olive Oil",
+                "Price": "$805",
+                "Size/Weight": "16.9 fl oz"
+            },
+            {
+                "Name": "Carlini Vegetable Oil",
+                "Price": "$385",
+                "Size/Weight": "48 fl oz"
+            },
+            {
+                "Name": "Stonemill Onion Powder",
+                "Price": "$109",
+                "Size/Weight": "2.62 oz"
+            },
+            {
+                "Name": "Carlini Canola Oil",
+                "Price": "$415",
+                "Size/Weight": "48 fl oz"
+            },
+            {
+                "Name": "Simply Nature Organic Wildflower Honey",
+                "Price": "$519",
+                "Size/Weight": "12 oz"
+            },
+            {
+                "Name": "Baker's Corner All Purpose Flour",
+                "Price": "$275",
+                "Size/Weight": "5 lb"
+            },
+            {
+                "Name": "Tuscan Garden Ranch Salad Dressing and Seasoning Mix",
+                "Price": "$065",
+                "Size/Weight": "1 oz"
+            },
+            {
+                "Name": "Berryhill Honey Bear",
+                "Price": "$435",
+                "Size/Weight": "12 oz"
+            },
+            {
+                "Name": "Simply Nature Avocado Oil",
+                "Price": "$659",
+                "Size/Weight": "17 fl oz"
+            },
+            {
+                "Name": "Specially Selected Pure Maple Syrup",
+                "Price": "$695",
+                "Size/Weight": "12.5 fl oz"
+            },
+            {
+                "Name": "Jiffy Corn Muffin Mix",
+                "Price": "$075",
+                "Size/Weight": "8.5 oz"
+            },
+            {
+                "Name": "Carlini Pure Olive Oil",
+                "Price": "$755",
+                "Size/Weight": "16.9 fl oz"
+            },
+            {
+                "Name": "Stonemill Parsley Flakes",
+                "Price": "$109",
+                "Size/Weight": "0.25 oz"
+            },
+            {
+                "Name": "Carlini Olive Oil Cooking Spray",
+                "Price": "$605",
+                "Size/Weight": "7 oz"
+            },
+            {
+                "Name": "Baker's Corner Mini Marshmallows",
+                "Price": "$129",
+                "Size/Weight": "10 oz"
+            },
+            {
+                "Name": "Baker's Corner Semi Sweet Chocolate Morsels",
+                "Price": "$375",
+                "Size/Weight": "12 oz"
+            },
+            {
+                "Name": "Stonemill Iodized Table Salt",
+                "Price": "$085",
+                "Size/Weight": "26 oz"
+            },
+            {
+                "Name": "Baker's Corner Semi Sweet Mini Chocolate Morsels",
+                "Price": "$375",
+                "Size/Weight": "12 oz"
+            },
+            {
+                "Name": "Millville Lite Pancake Syrup",
+                "Price": "$285",
+                "Size/Weight": "24 fl oz"
+            },
+            {
+                "Name": "Bake House Creations Jumbo Buttermilk Biscuits",
+                "Price": "$209",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Stonemill Minced Onion",
+                "Price": "$109",
+                "Size/Weight": "2 oz"
+            },
+            {
+                "Name": "Berryhill Honey",
+                "Price": "$565",
+                "Size/Weight": "24 oz"
+            },
+            {
+                "Name": "Stonemill Brown Gravy Mix",
+                "Price": "$065",
+                "Size/Weight": "0.87 oz"
+            },
+            {
+                "Name": "Tuscan Garden White Vinegar",
+                "Price": "$155",
+                "Size/Weight": "32 fl oz"
+            },
+            {
+                "Name": "Bake House Creations Crescent Rolls",
+                "Price": "$239",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Stonemill Lemon Pepper Seasoning",
+                "Price": "$109",
+                "Size/Weight": "3.5 oz"
+            },
+            {
+                "Name": "Casa Mamita Less Sodium Taco Seasoning Mix",
+                "Price": "$065",
+                "Size/Weight": "1 oz"
+            },
+            {
+                "Name": "Tuscan Garden White Vinegar",
+                "Price": "$409",
+                "Size/Weight": "128 fl oz"
+            },
+            {
+                "Name": "Stonemill Paprika",
+                "Price": "$109",
+                "Size/Weight": "2.12 oz"
+            }
+        ]
+    },
+    {
+        "Category": "Canned goods",
+        "Items": [
+            {
+                "Name": "Gourmet Peaches with Ginger Flavor",
+                "Price": "$369",
+                "Size/Weight": "19.5 oz"
+            },
+            {
+                "Name": "Brookdale Chunk Chicken Breast",
+                "Price": "$405",
+                "Size/Weight": "12.5 oz"
+            },
+            {
+                "Name": "Gourmet Peaches in Passion Fruit Juice",
+                "Price": "$369",
+                "Size/Weight": "19.5 oz"
+            },
+            {
+                "Name": "Gourmet Peaches in Pineapple Juice with Coconut Flavor",
+                "Price": "$369",
+                "Size/Weight": "19.5 oz"
+            },
+            {
+                "Name": "Happy Harvest Whole Kernel Corn",
+                "Price": "$095",
+                "Size/Weight": "15.25 oz"
+            },
+            {
+                "Name": "Sweet Harvest Mandarin Oranges in Light Syrup",
+                "Price": "$109",
+                "Size/Weight": "15 oz"
+            },
+            {
+                "Name": "Happy Harvest Cut Green Beans",
+                "Price": "$095",
+                "Size/Weight": "14.5 oz"
+            },
+            {
+                "Name": "Tuscan Garden Marinated Artichoke Quarters",
+                "Price": "$315",
+                "Size/Weight": "12 oz"
+            },
+            {
+                "Name": "Tuscan Garden Artichoke Quarters in Water",
+                "Price": "$315",
+                "Size/Weight": "12 oz"
+            },
+            {
+                "Name": "Simply Nature Organic Black Beans",
+                "Price": "$135",
+                "Size/Weight": "15.5 oz"
+            },
+            {
+                "Name": "Dakota's Pride",
+                "Price": "$109",
+                "Size/Weight": "15 oz"
+            },
+            {
+                "Name": "Northern Catch Chunk Light Tuna in Water",
+                "Price": "$109",
+                "Size/Weight": "5 oz"
+            },
+            {
+                "Name": "Dakota's Pride Homestyle Baked Beans",
+                "Price": "$209",
+                "Size/Weight": "28 oz"
+            },
+            {
+                "Name": "Dakota's Pride Bold and Spicy Baked Beans",
+                "Price": "$209",
+                "Size/Weight": "28 oz"
+            },
+            {
+                "Name": "Happy Harvest Tomato Sauce",
+                "Price": "$059",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Casa Mamita Diced Tomatoes with Green Chilies",
+                "Price": "$109",
+                "Size/Weight": "10 oz"
+            },
+            {
+                "Name": "Sweet Harvest Pineapple Chunks in Pineapple Juice",
+                "Price": "$165",
+                "Size/Weight": "20 oz"
+            },
+            {
+                "Name": "Tuscan Garden Banana Peppers",
+                "Price": "$295",
+                "Size/Weight": "16 fl oz"
+            },
+            {
+                "Name": "Dakota's Pride Garbanzo Beans",
+                "Price": "$105",
+                "Size/Weight": "15.5 oz"
+            },
+            {
+                "Name": "Dakota's Pride Dark Red Kidney Beans",
+                "Price": "$105",
+                "Size/Weight": "15.5 oz"
+            },
+            {
+                "Name": "Happy Harvest Canned Mushrooms",
+                "Price": "$085",
+                "Size/Weight": "4 oz"
+            },
+            {
+                "Name": "Happy Harvest Tomato Paste",
+                "Price": "$099",
+                "Size/Weight": "6 oz"
+            },
+            {
+                "Name": "Happy Harvest Medium Sweet Peas",
+                "Price": "$095",
+                "Size/Weight": "15 oz"
+            },
+            {
+                "Name": "Sweet Harvest Pineapple Slices in Pineapple Juice",
+                "Price": "$165",
+                "Size/Weight": "20 oz"
+            },
+            {
+                "Name": "Sweet Harvest Peach Slices in 100% Juice",
+                "Price": "$125",
+                "Size/Weight": "14.75 oz"
+            },
+            {
+                "Name": "Dakota's Pride Mild Chili Beans",
+                "Price": "$105",
+                "Size/Weight": "15.5 oz"
+            },
+            {
+                "Name": "Brookdale Corned Beef Hash",
+                "Price": "$309",
+                "Size/Weight": "14 oz"
+            },
+            {
+                "Name": "Happy Harvest French Green Beans",
+                "Price": "$089",
+                "Size/Weight": "14.5 oz"
+            },
+            {
+                "Name": "Bon Italia Spaghetti Rings with Meatballs",
+                "Price": "$165",
+                "Size/Weight": "15 oz"
+            },
+            {
+                "Name": "Northern Catch Solid White Tuna",
+                "Price": "$175",
+                "Size/Weight": "5 oz"
+            },
+            {
+                "Name": "Northern Catch Pink Salmon",
+                "Price": "$355",
+                "Size/Weight": "14.75 oz"
+            },
+            {
+                "Name": "Happy Harvest Diced Tomatoes",
+                "Price": "$095",
+                "Size/Weight": "14.5 oz"
+            },
+            {
+                "Name": "Dakota's Pride Great Northern Beans",
+                "Price": "$105",
+                "Size/Weight": "15.5 oz"
+            },
+            {
+                "Name": "Happy Harvest Crushed Tomatoes",
+                "Price": "$165",
+                "Size/Weight": "28 oz"
+            },
+            {
+                "Name": "Brookdale Vienna Sausage",
+                "Price": "$099",
+                "Size/Weight": "5 oz"
+            },
+            {
+                "Name": "Lunch Buddies Variety Pack Applesauce Squeezies",
+                "Price": "$695",
+                "Size/Weight": "3.2 oz"
+            },
+            {
+                "Name": "Sweet Harvest Original Applesauce",
+                "Price": "$275",
+                "Size/Weight": "24 oz"
+            },
+            {
+                "Name": "Simply Nature Unsweetened Applesauce",
+                "Price": "$369",
+                "Size/Weight": "46 oz"
+            },
+            {
+                "Name": "Casa Mamita Fat Free Refried Beans",
+                "Price": "$125",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Sweet Harvest Cinnamon Applesauce",
+                "Price": "$275",
+                "Size/Weight": "24 oz"
+            }
+        ]
+    },
+    {
+        "Category": "Seasonal vegetables",
+        "Items": [
+            {
+                "Name": "Multi-Colored Peppers, Package",
+                "Price": "$285",
+                "Size/Weight": "3 ct"
+            },
+            {
+                "Name": "Mini Cucumbers, Package",
+                "Price": "$215",
+                "Size/Weight": "1 lb"
+            },
+            {
+                "Name": "Cucumber",
+                "Price": "$065",
+                "Size/Weight": "1 each"
+            },
+            {
+                "Name": "Green Peppers, Package",
+                "Price": "$219",
+                "Size/Weight": "3 ct"
+            },
+            {
+                "Name": "Sweet Corn, Package",
+                "Price": "$309",
+                "Size/Weight": "4 ct"
+            },
+            {
+                "Name": "Snacking Tomatoes on the Vine, Package",
+                "Price": "$385",
+                "Size/Weight": "12 oz"
+            },
+            {
+                "Name": "Zucchini, Package",
+                "Price": "$218",
+                "Size/Weight": "$1.45 / lb"
+            },
+            {
+                "Name": "Seedless Cucumber",
+                "Price": "$105",
+                "Size/Weight": "1 each"
+            },
+            {
+                "Name": "Cherub Grape Tomatoes, Package",
+                "Price": "$265",
+                "Size/Weight": "10 oz"
+            },
+            {
+                "Name": "Grape Tomatoes, Package",
+                "Price": "$209",
+                "Size/Weight": "10 oz"
+            },
+            {
+                "Name": "Beefsteak Tomatoes, Package",
+                "Price": "$205",
+                "Size/Weight": "1 lb"
+            },
+            {
+                "Name": "Tomatoes On the Vine, Package",
+                "Price": "$309",
+                "Size/Weight": "24 oz"
+            },
+            {
+                "Name": "Organic Mini Cucumbers, Bag",
+                "Price": "$365",
+                "Size/Weight": "1 lb"
+            },
+            {
+                "Name": "Campari on the Vine Tomatoes",
+                "Price": "$385",
+                "Size/Weight": "1 each"
+            },
+            {
+                "Name": "Organic Cherub Grape Tomatoes, Package",
+                "Price": "$385",
+                "Size/Weight": "10 oz"
+            },
+            {
+                "Name": "Gourmet Medley Tomatoes, Package",
+                "Price": "$315",
+                "Size/Weight": "12 oz"
+            },
+            {
+                "Name": "Organic Zucchini, Package",
+                "Price": "$274",
+                "Size/Weight": "$2.19 / lb"
+            },
+            {
+                "Name": "Party Pack Tomatoes",
+                "Price": "$549",
+                "Size/Weight": "1.5 lb"
+            },
+            {
+                "Name": "Organic Grape Tomatoes, Package",
+                "Price": "$309",
+                "Size/Weight": "10 oz"
+            },
+            {
+                "Name": "Organic Roma Tomatoes, Bag",
+                "Price": "$265",
+                "Size/Weight": "1 lb"
+            }
+        ]
+    },
+    {
+        "Category": "Deli meats",
+        "Items": [
+            {
+                "Name": "Mama Cozzi's Pizza Kitchen Sliced Pepperoni",
+                "Price": "$305",
+                "Size/Weight": "6 oz"
+            },
+            {
+                "Name": "Lunch Mate Black Forest Ham",
+                "Price": "$655",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Appleton Farms Prosciutto",
+                "Price": "$549",
+                "Size/Weight": "4 oz"
+            },
+            {
+                "Name": "Lunch Mate Honey Ham",
+                "Price": "$655",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Lunch Mate Oven Roasted Turkey Breast in Pillow Pack",
+                "Price": "$655",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Lunch Mate Oven Roasted Chicken Breast",
+                "Price": "$655",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Lunch Mate Honey Smoked Turkey Breast in Pillow Pack",
+                "Price": "$655",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Lunch Mate Smoked Ham",
+                "Price": "$655",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Lunch Mate Smoked Turkey",
+                "Price": "$655",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Lunch Mate Black Forest Turkey",
+                "Price": "$655",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Deli Sliced Genoa Salami",
+                "Price": "$375",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Lunch Mate Oven Roasted Turkey in Lunch Meat Tub",
+                "Price": "$695",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Mama Cozzi's Pizza Kitchen Sliced Turkey Pepperoni",
+                "Price": "$419",
+                "Size/Weight": "5 oz"
+            },
+            {
+                "Name": "Deli Sliced Buffalo Chicken",
+                "Price": "$375",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Lunch Mate Regular Bologna",
+                "Price": "$239",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Lunch Mate Oven Roasted Turkey Breast",
+                "Price": "$475",
+                "Size/Weight": "9 oz"
+            },
+            {
+                "Name": "Lunch Mate 1lb Honey Ham",
+                "Price": "$695",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Lunch Mate Rotisserie Chicken Breast",
+                "Price": "$475",
+                "Size/Weight": "9 oz"
+            },
+            {
+                "Name": "Priano Genoa Salami and Provolone Cheese Tray",
+                "Price": "$345",
+                "Size/Weight": "1 each"
+            },
+            {
+                "Name": "Priano Hot Genoa Salami and Hot Provolone Cheese Tray",
+                "Price": "$345",
+                "Size/Weight": "2.5 oz"
+            },
+            {
+                "Name": "Priano Parma Salami and Smoked Provolne Tray",
+                "Price": "$345",
+                "Size/Weight": "2.5 oz"
+            },
+            {
+                "Name": "Specially Selected Panino Roll Pepperoni",
+                "Price": "$589",
+                "Size/Weight": "6 oz"
+            },
+            {
+                "Name": "Deli Sliced Honey Ham",
+                "Price": "$375",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Lunch Mate Family Size Lower Sodium Oven Roasted Turkey in Lunch Meat Tub",
+                "Price": "$695",
+                "Size/Weight": "15 oz"
+            },
+            {
+                "Name": "Specially Selected Panino Roll Prosciutto",
+                "Price": "$589",
+                "Size/Weight": "6 oz"
+            },
+            {
+                "Name": "Lunch Mate Roast Beef",
+                "Price": "$695",
+                "Size/Weight": "14 oz"
+            },
+            {
+                "Name": "Lunch Mate Sliced Cooked Ham",
+                "Price": "$409",
+                "Size/Weight": "14 oz"
+            },
+            {
+                "Name": "Specially Selected Panino Roll Genoa Salami",
+                "Price": "$589",
+                "Size/Weight": "6 oz"
+            },
+            {
+                "Name": "Lunch Mate Genoa Salami",
+                "Price": "$535",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Simms Sliced Hard Salami",
+                "Price": "$649",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Appleton Farms Gourmet Deli Selection",
+                "Price": "$605",
+                "Size/Weight": "6 oz"
+            },
+            {
+                "Name": "Lunch Mate Mesquite Turkey Breast",
+                "Price": "$475",
+                "Size/Weight": "9 oz"
+            },
+            {
+                "Name": "Lunch Mate 1lb Smoked Ham",
+                "Price": "$695",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Appleton Farms Bite Size Original Salami",
+                "Price": "$795",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Appleton Farms Original Sliced Salami",
+                "Price": "$989",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Deli Sliced Honey Turkey",
+                "Price": "$375",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Priano Salalme Italiano",
+                "Price": "$495",
+                "Size/Weight": "3 oz"
+            },
+            {
+                "Name": "Priano Prosciutto",
+                "Price": "$495",
+                "Size/Weight": "3 oz"
+            },
+            {
+                "Name": "Appleton Farms Uncured Honey Quarter Boneless Sliced Ham",
+                "Price": "$943",
+                "Size/Weight": "$4.49 / lb"
+            },
+            {
+                "Name": "Lunch Mate Roasted Turkey Breast",
+                "Price": "$409",
+                "Size/Weight": "14 oz"
+            }
+        ]
+    },
+    {
+        "Category": "Fruit juice",
+        "Items": [
+            {
+                "Name": "Nature's Nectar Premium Orange Juice Not From Concentrate No Pulp",
+                "Price": "$369",
+                "Size/Weight": "52 fl oz"
+            },
+            {
+                "Name": "Nature's Nectar 100% Apple Juice",
+                "Price": "$209",
+                "Size/Weight": "64 fl oz"
+            },
+            {
+                "Name": "Nature's Nectar Strawberry Kiwi Juice Drink",
+                "Price": "$189",
+                "Size/Weight": "59 fl oz"
+            },
+            {
+                "Name": "Nature's Nectar Guava Mango Juice Drink",
+                "Price": "$189",
+                "Size/Weight": "59 fl oz"
+            },
+            {
+                "Name": "Simply Nature Organic 100% Apple Juice",
+                "Price": "$305",
+                "Size/Weight": "64 fl oz"
+            },
+            {
+                "Name": "Nature's Nectar Cranberry 100% Juice",
+                "Price": "$439",
+                "Size/Weight": "64 fl oz"
+            },
+            {
+                "Name": "Nature's Nectar Conventional Lemonade",
+                "Price": "$215",
+                "Size/Weight": "64 fl oz"
+            },
+            {
+                "Name": "Nature's Nectar 100% Grape Juice",
+                "Price": "$365",
+                "Size/Weight": "64 fl oz"
+            },
+            {
+                "Name": "Nature's Nectar Cranberry Grape Juice Cocktail",
+                "Price": "$305",
+                "Size/Weight": "64 fl oz"
+            },
+            {
+                "Name": "Nature's Nectar Cranberry Apple Juice Cocktail",
+                "Price": "$305",
+                "Size/Weight": "64 fl oz"
+            },
+            {
+                "Name": "Simply Nature Organic Apple Juice Boxes",
+                "Price": "$395",
+                "Size/Weight": "8 x 6.75 fl oz"
+            },
+            {
+                "Name": "Nature's Nectar Cranberry Pomegranate Juice Cocktail",
+                "Price": "$305",
+                "Size/Weight": "64 fl oz"
+            },
+            {
+                "Name": "Nature's Nectar Zero Sugar Juice Cocktail CranGrape",
+                "Price": "$309",
+                "Size/Weight": "64 fl oz"
+            },
+            {
+                "Name": "Nature's Nectar Orange Peach Mango",
+                "Price": "$435",
+                "Size/Weight": "64 fl oz"
+            },
+            {
+                "Name": "Nature's Nectar Premium Orange Juice Not From Concentrate with Calcium and Vitamin D",
+                "Price": "$369",
+                "Size/Weight": "52 fl oz"
+            },
+            {
+                "Name": "Nature's Nectar 100% White Grape Juice",
+                "Price": "$365",
+                "Size/Weight": "64 fl oz"
+            },
+            {
+                "Name": "Simply Nature Organic Strawberry Lemonade",
+                "Price": "$329",
+                "Size/Weight": "64 fl oz"
+            },
+            {
+                "Name": "Nature's Nectar Pineapple Juice 6pk",
+                "Price": "$365",
+                "Size/Weight": "36 fl oz"
+            },
+            {
+                "Name": "Simply Nature Pomegranate Plum 100% Juice",
+                "Price": "$439",
+                "Size/Weight": "64 fl oz"
+            },
+            {
+                "Name": "Nature's Nectar Apple 100% Juice",
+                "Price": "$395",
+                "Size/Weight": "8 x 6.75 fl oz"
+            },
+            {
+                "Name": "Simply Nature Organic Lemonade",
+                "Price": "$329",
+                "Size/Weight": "64 fl oz"
+            },
+            {
+                "Name": "Nature's Nectar 100% Pure Squeezed Orange Juice Not From Concentrate with Pulp",
+                "Price": "$369",
+                "Size/Weight": "52 fl oz"
+            },
+            {
+                "Name": "Simply Nature Organic Immunity Blend 100% Juice",
+                "Price": "$505",
+                "Size/Weight": "33.8 fl oz"
+            },
+            {
+                "Name": "PurAqua Cherry Limeade",
+                "Price": "$085",
+                "Size/Weight": "33.8 fl oz"
+            },
+            {
+                "Name": "Nature's Nectar Cranberry Raspberry Juice Cocktail",
+                "Price": "$305",
+                "Size/Weight": "64 fl oz"
+            },
+            {
+                "Name": "Nature's Nectar Cranberry Cocktail",
+                "Price": "$305",
+                "Size/Weight": "64 fl oz"
+            },
+            {
+                "Name": "Simply Nature Organic Super Food 100% Juice",
+                "Price": "$505",
+                "Size/Weight": "33.8 fl oz"
+            },
+            {
+                "Name": "Nature's Nectar Zero Sugar Juice Cocktail Cranberry",
+                "Price": "$309",
+                "Size/Weight": "64 fl oz"
+            },
+            {
+                "Name": "Nature's Nectar Splash Berry Blend Juice Cocktail",
+                "Price": "$319",
+                "Size/Weight": "64 fl oz"
+            },
+            {
+                "Name": "Nature's Nectar Light Orange Juice No Pulp",
+                "Price": "$369",
+                "Size/Weight": "52 fl oz"
+            },
+            {
+                "Name": "Capri Sun Pacific Cooler",
+                "Price": "$415",
+                "Size/Weight": "10 x 6 fl oz"
+            },
+            {
+                "Name": "Simply Nature Black Cherry Plum 100% Juice",
+                "Price": "$439",
+                "Size/Weight": "64 fl oz"
+            },
+            {
+                "Name": "Nature's Nectar Mango Passion 100% Juice",
+                "Price": "$329",
+                "Size/Weight": "64 fl oz"
+            },
+            {
+                "Name": "Cold Pressed Organic Cold Pressed Lemonade",
+                "Price": "$275",
+                "Size/Weight": "15.2 fl oz"
+            },
+            {
+                "Name": "Nature's Nectar Mango Tangerine 100% Juice",
+                "Price": "$329",
+                "Size/Weight": "64 fl oz"
+            },
+            {
+                "Name": "Nature's Nectar Watermelon Cocktail",
+                "Price": "$319",
+                "Size/Weight": "64 fl oz"
+            },
+            {
+                "Name": "Capri Sun Strawberry Kiwi Juice Pouches",
+                "Price": "$415",
+                "Size/Weight": "10 x 6 fl oz"
+            },
+            {
+                "Name": "Nature's Nectar 100% Lime Juice",
+                "Price": "$275",
+                "Size/Weight": "32 fl oz"
+            },
+            {
+                "Name": "Nature's Nectar Ruby Red Grapefruit",
+                "Price": "$319",
+                "Size/Weight": "64 fl oz"
+            },
+            {
+                "Name": "Simply Nature Organic Antioxidant Power 100% Juice",
+                "Price": "$505",
+                "Size/Weight": "33.8 fl oz"
+            }
+        ]
+    },
+    {
+        "Category": "Frozen entrees",
+        "Items": [
+            {
+                "Name": "Mama Cozzi's Pizza Kitchen",
+                "Price": "$329",
+                "Size/Weight": "14.3 oz"
+            },
+            {
+                "Name": "Mama Cozzi's Pizza Kitchen Pepperoni French Bread Pizza",
+                "Price": "$419",
+                "Size/Weight": "11.25 oz"
+            },
+            {
+                "Name": "Bremer Chicken Pot Pie",
+                "Price": "$125",
+                "Size/Weight": "7 oz"
+            },
+            {
+                "Name": "Bremer Garlic Chicken Skillet",
+                "Price": "$575",
+                "Size/Weight": "21 oz"
+            },
+            {
+                "Name": "Casa Mamita Beef and Bean Burritos",
+                "Price": "$495",
+                "Size/Weight": "32 oz"
+            },
+            {
+                "Name": "Fusia Asian Inspirations Chicken Lo Mein",
+                "Price": "$735",
+                "Size/Weight": "20 oz"
+            },
+            {
+                "Name": "Cattlemen's Ranch Smashed Burgers",
+                "Price": "$879",
+                "Size/Weight": "2 lb"
+            },
+            {
+                "Name": "Priano Cheese Ravioli",
+                "Price": "$485",
+                "Size/Weight": "25 oz"
+            },
+            {
+                "Name": "Bremer Lasagna with Meat Sauce",
+                "Price": "$769",
+                "Size/Weight": "38 oz"
+            },
+            {
+                "Name": "Mama Cozzi's Pizza Kitchen Original Thin Crust Meat Lovers Pizza",
+                "Price": "$329",
+                "Size/Weight": "14.9 oz"
+            },
+            {
+                "Name": "Whole & Simple Chix Cil Lime Burrritos",
+                "Price": "$825",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Casa Mamita Chicken Quesadilla",
+                "Price": "$599",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Whole & Simple Southwest Chicken Quinoa Bowl",
+                "Price": "$405",
+                "Size/Weight": "10.5 oz"
+            },
+            {
+                "Name": "Mama Cozzi's Pizza Kitchen Original Thin Crust Supreme Pizza",
+                "Price": "$329",
+                "Size/Weight": "15.8 oz"
+            },
+            {
+                "Name": "Casa Mamita Cheese Quesadilla",
+                "Price": "$599",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Fusia Asian Inspirations Chicken Fried Rice",
+                "Price": "$735",
+                "Size/Weight": "22 oz"
+            },
+            {
+                "Name": "Whole & Simple Mediterranean Chicken Quinoa Bowl",
+                "Price": "$405",
+                "Size/Weight": "10.5 oz"
+            },
+            {
+                "Name": "Mama Cozzi's Pizza Kitchen Original Thin Crust Cheese Pizza",
+                "Price": "$329",
+                "Size/Weight": "13.8 oz"
+            },
+            {
+                "Name": "Mama Cozzi's Pizza Kitchen Pepperoni Rising Crust Pizza",
+                "Price": "$545",
+                "Size/Weight": "30.2 oz"
+            },
+            {
+                "Name": "Mama Cozzi's Pizza Kitchen Cheese Rising Crust Pizza",
+                "Price": "$545",
+                "Size/Weight": "29.75 oz"
+            },
+            {
+                "Name": "Fusia Asian Inspirations Shrimp Lo Mein",
+                "Price": "$499",
+                "Size/Weight": "20 oz"
+            },
+            {
+                "Name": "Fusia Asian Inspirations Shrimp & Avocado Roll",
+                "Price": "$639",
+                "Size/Weight": "11.5 oz"
+            },
+            {
+                "Name": "Fusia Asian Inspirations Beef Lo Mein",
+                "Price": "$599",
+                "Size/Weight": "21 oz"
+            },
+            {
+                "Name": "Bremer Alfredo Chicken Skillet",
+                "Price": "$575",
+                "Size/Weight": "21 oz"
+            },
+            {
+                "Name": "Fusia Asian Inspirations Beef and Broccoli",
+                "Price": "$599",
+                "Size/Weight": "21 oz"
+            },
+            {
+                "Name": "Mama Cozzi's Pizza Kitchen Original Thin Crust Sausage Pizza",
+                "Price": "$329",
+                "Size/Weight": "14.4 oz"
+            },
+            {
+                "Name": "Mama Cozzi's Pizza Kitchen Cheesy Garlic French Bread Pizza",
+                "Price": "$849",
+                "Size/Weight": "26.22 oz"
+            },
+            {
+                "Name": "Fusia Asian Inspirations Shrimp Fried Rice",
+                "Price": "$499",
+                "Size/Weight": "20 oz"
+            },
+            {
+                "Name": "Kirkwood Cordon Bleu Stuffed Chicken Entree",
+                "Price": "$399",
+                "Size/Weight": "10 oz"
+            },
+            {
+                "Name": "Casa Mamita Bean and Cheese Burritos",
+                "Price": "$495",
+                "Size/Weight": "32 oz"
+            },
+            {
+                "Name": "Mama Cozzi's Pizza Kitchen Stuffed Crust Cheese Pizza",
+                "Price": "$835",
+                "Size/Weight": "30.4 oz"
+            },
+            {
+                "Name": "Mama Cozzi's Pizza Kitchen Korean Bulgogi Pizza",
+                "Price": "$499",
+                "Size/Weight": "14.4 oz"
+            },
+            {
+                "Name": "Mama Cozzi's Pizza Kitchen Toasted Beef Ravioli",
+                "Price": "$579",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Fremont Fish Market Seafood Boil",
+                "Price": "$989",
+                "Size/Weight": "35.13 oz"
+            },
+            {
+                "Name": "Casa Mamita Chimi Beef & Cheese 8 pack",
+                "Price": "$879",
+                "Size/Weight": "40 oz"
+            },
+            {
+                "Name": "Mama Cozzi's Pizza Kitchen Stuffed Crust Chicken Bacon Ranch Pizza",
+                "Price": "$835",
+                "Size/Weight": "30.25 oz"
+            },
+            {
+                "Name": "Mama Cozzi's Pizza Kitchen Cauliflower Crust Pizza Margherita",
+                "Price": "$739",
+                "Size/Weight": "11.64 oz"
+            },
+            {
+                "Name": "liveGfree Gluten Free Gen Tso's Chicken",
+                "Price": "$739",
+                "Size/Weight": "22 oz"
+            },
+            {
+                "Name": "Mama Cozzi's Pizza Kitchen Cauliflower Crust 3 Cheese Pizza",
+                "Price": "$739",
+                "Size/Weight": "11.64 oz"
+            },
+            {
+                "Name": "Mama Cozzi's Pizza Kitchen Stuffed Crust Pepperoni Pizza",
+                "Price": "$835",
+                "Size/Weight": "29.85 oz"
+            }
+        ]
+    },
+    {
+        "Category": "Condiments",
+        "Items": [
+            {
+                "Name": "Burman's Jalapeno Spicy Ketchup",
+                "Price": "$245",
+                "Size/Weight": "20 fl oz"
+            },
+            {
+                "Name": "Burman's Habanero Spicy Ketchup",
+                "Price": "$245",
+                "Size/Weight": "20 fl oz"
+            },
+            {
+                "Name": "Burman's Extra Hot Hot Sauce",
+                "Price": "$275",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Rao's Homemade Tomato Basil Pasta Sauce",
+                "Price": "$835",
+                "Size/Weight": "24 oz"
+            },
+            {
+                "Name": "Burman's Ketchup",
+                "Price": "$215",
+                "Size/Weight": "38 oz"
+            },
+            {
+                "Name": "Specially Selected Three Cheese Vinaigrette Dressing",
+                "Price": "$395",
+                "Size/Weight": "12 fl oz"
+            },
+            {
+                "Name": "Specially Selected Raspberry Vinaigrette Dressing",
+                "Price": "$395",
+                "Size/Weight": "12 fl oz"
+            },
+            {
+                "Name": "Rao's Homemade Marinara Pasta Sauce",
+                "Price": "$835",
+                "Size/Weight": "24 oz"
+            },
+            {
+                "Name": "Tuscan Garden Jalapeno Hot Ranch",
+                "Price": "$329",
+                "Size/Weight": "20 fl oz"
+            },
+            {
+                "Name": "Tuscan Garden Ranch Dressing",
+                "Price": "$245",
+                "Size/Weight": "16 oz"
+            },
+            {
+                "Name": "Tuscan Garden Hot Honey Ranch",
+                "Price": "$329",
+                "Size/Weight": "20 fl oz"
+            },
+            {
+                "Name": "Bachan's Japanese BBQ sauce Japanese Rstd Garlic BBQ",
+                "Price": "$798",
+                "Size/Weight": "17 oz"
+            },
+            {
+                "Name": "Reggano Tomato, Basil & Garlic Pasta Sauce",
+                "Price": "$175",
+                "Size/Weight": "24 oz"
+            },
+            {
+                "Name": "Specially Selected House Italian Vinaigrette Dressing",
+                "Price": "$395",
+                "Size/Weight": "12 fl oz"
+            },
+            {
+                "Name": "Oh Snap! Pickling Co. Dilly Bites 6 Pack",
+                "Price": "$769",
+                "Size/Weight": "6 x 3.25 fl oz"
+            },
+            {
+                "Name": "Stonemill Minced Garlic in Water",
+                "Price": "$255",
+                "Size/Weight": "8 oz"
+            },
+            {
+                "Name": "Bachan's Japanese BBQ sauce Japanese Hella Hot BBQ",
+                "Price": "$798",
+                "Size/Weight": "15.5 oz"
+            },
+            {
+                "Name": "Casa Mamita Salsa Con Queso",
+                "Price": "$285",
+                "Size/Weight": "15 oz"
+            },
+            {
+                "Name": "Burman's Real Mayonnaise",
+                "Price": "$355",
+                "Size/Weight": "30 fl oz"
+            },
+            {
+                "Name": "Great Gherkins Smokey BBQ Sliced Pickle Chips",
+                "Price": "$365",
+                "Size/Weight": "24 fl oz"
+            },
+            {
+                "Name": "Great Gherkins Sweet Relish",
+                "Price": "$205",
+                "Size/Weight": "16 fl oz"
+            },
+            {
+                "Name": "Tuscan Garden Buttermilk Ranch Dressing",
+                "Price": "$245",
+                "Size/Weight": "16 fl oz"
+            },
+            {
+                "Name": "Great Gherkins Sweet Heat Sliced Pickle Chips",
+                "Price": "$365",
+                "Size/Weight": "24 fl oz"
+            },
+            {
+                "Name": "Tuscan Garden Chunky Blue Cheese Dressing",
+                "Price": "$245",
+                "Size/Weight": "16 fl oz"
+            },
+            {
+                "Name": "Simply Nature Organic Ketchup",
+                "Price": "$245",
+                "Size/Weight": "24 oz"
+            },
+            {
+                "Name": "German Style Sauerkraut",
+                "Price": "$189",
+                "Size/Weight": "24 oz"
+            },
+            {
+                "Name": "Burman's Hot Sauce",
+                "Price": "$195",
+                "Size/Weight": "12 fl oz"
+            },
+            {
+                "Name": "Tuscan Garden Zesty Italian Dressing",
+                "Price": "$245",
+                "Size/Weight": "16 fl oz"
+            },
+            {
+                "Name": "Specially Selected Garlic Viniagrette Dressing",
+                "Price": "$395",
+                "Size/Weight": "12 fl oz"
+            },
+            {
+                "Name": "Specially Selected Greek Vinaigrette Dressing",
+                "Price": "$395",
+                "Size/Weight": "12 fl oz"
+            },
+            {
+                "Name": "Reggano Meat Pasta Sauce",
+                "Price": "$175",
+                "Size/Weight": "24 oz"
+            },
+            {
+                "Name": "Tuscan Garden Honey Mustard Dressing",
+                "Price": "$245",
+                "Size/Weight": "16 fl oz"
+            },
+            {
+                "Name": "Priano Genovese Pesto",
+                "Price": "$299",
+                "Size/Weight": "6.7 oz"
+            },
+            {
+                "Name": "Tuscan Garden Thousand Island Dressing",
+                "Price": "$245",
+                "Size/Weight": "16 fl oz"
+            },
+            {
+                "Name": "Burman's Steak Sauce",
+                "Price": "$235",
+                "Size/Weight": "10 oz"
+            },
+            {
+                "Name": "Tuscan Garden Light Ranch Dressing",
+                "Price": "$245",
+                "Size/Weight": "16 fl oz"
+            },
+            {
+                "Name": "Great Gherkins Dill Relish",
+                "Price": "$205",
+                "Size/Weight": "16 fl oz"
+            },
+            {
+                "Name": "Kosher Baby Dill Pickles",
+                "Price": "$185",
+                "Size/Weight": "16 fl oz"
+            },
+            {
+                "Name": "Tuscan Garden Large Ripe Pitted Olives",
+                "Price": "$215",
+                "Size/Weight": "6 oz"
+            },
+            {
+                "Name": "Tuscan Garden California French Dressing",
+                "Price": "$245",
+                "Size/Weight": "16 fl oz"
+            },
+            {
+                "Name": "Tuscan Garden Italian Dressing",
+                "Price": "$245",
+                "Size/Weight": "16 fl oz"
+            }
+        ]
+    }
+]
